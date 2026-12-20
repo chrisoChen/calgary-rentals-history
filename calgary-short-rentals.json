@@ -69,6 +69,36 @@
     ":@computed_region_p8tp_5dkv": "14"
   },
   {
+    "business_licence_number": "BL293344",
+    "business_id": "16644718",
+    "address": "18R WALDEN CO SE",
+    "business_licence_type": "SHORT TERM RENTAL - PRIMARY RESIDENCE",
+    "type_of_residence": "Legally registered suite",
+    "licenced_date": "2026-07-23T12:28:21",
+    "licenced_expiry_date": "2027-07-23T12:28:21",
+    "status_description": "Licensed"
+  },
+  {
+    "business_licence_number": "BL239419",
+    "business_id": "15966914",
+    "address": "178R CRANFIELD GR SE",
+    "business_licence_type": "SHORT TERM RENTAL - PRIMARY RESIDENCE",
+    "type_of_residence": "Legally registered suite",
+    "licenced_date": "2026-12-01T13:37:21",
+    "licenced_expiry_date": "2027-12-01T13:37:21",
+    "status_description": "Licensed"
+  },
+  {
+    "business_licence_number": "BL304083",
+    "business_id": "16767444",
+    "address": "920B 17 AV SE",
+    "business_licence_type": "SHORT TERM RENTAL - NON-PRIMARY RESIDENCE",
+    "type_of_residence": "Apartment/condo unit",
+    "licenced_date": "2026-05-07T11:11:21",
+    "licenced_expiry_date": "2027-05-07T11:11:21",
+    "status_description": "Licensed"
+  },
+  {
     "business_licence_number": "BL280193",
     "business_id": "16486466",
     "address": "269R PANTEGO RD NW",
@@ -2630,6 +2660,27 @@
     ":@computed_region_4a3i_ccfj": "2",
     ":@computed_region_kxmf_bzkv": "237",
     ":@computed_region_p8tp_5dkv": "10"
+  },
+  {
+    "business_licence_number": "BL295780",
+    "business_id": "16672487",
+    "address": "#2804 1008 9 ST SW",
+    "business_licence_type": "SHORT TERM RENTAL - NON-PRIMARY RESIDENCE",
+    "type_of_residence": "Apartment/condo unit",
+    "status_description": "Licensed",
+    "longitude": "-114.08356870421531",
+    "latitude": "51.04361386008698",
+    "point": {
+      "type": "Point",
+      "coordinates": [
+        -114.08356870421531,
+        51.04361386008698
+      ]
+    },
+    ":@computed_region_4b54_tmc4": "14",
+    ":@computed_region_4a3i_ccfj": "1",
+    ":@computed_region_kxmf_bzkv": "260",
+    ":@computed_region_p8tp_5dkv": "2"
   },
   {
     "business_licence_number": "BL294490",
@@ -18351,16 +18402,6 @@
     ":@computed_region_p8tp_5dkv": "2"
   },
   {
-    "business_licence_number": "BL293344",
-    "business_id": "16644718",
-    "address": "18R WALDEN CO SE",
-    "business_licence_type": "SHORT TERM RENTAL - PRIMARY RESIDENCE",
-    "type_of_residence": "Legally registered suite",
-    "licenced_date": "2026-07-23T12:28:21",
-    "licenced_expiry_date": "2027-07-23T12:28:21",
-    "status_description": "Licensed"
-  },
-  {
     "business_licence_number": "BL301040",
     "business_id": "16733842",
     "address": "36R SAGE BANK CR NW",
@@ -23258,27 +23299,6 @@
     ":@computed_region_4a3i_ccfj": "1",
     ":@computed_region_kxmf_bzkv": "260",
     ":@computed_region_p8tp_5dkv": "5"
-  },
-  {
-    "business_licence_number": "BL295780",
-    "business_id": "16672487",
-    "address": "#2804 1008 9 ST SW",
-    "business_licence_type": "SHORT TERM RENTAL - NON-PRIMARY RESIDENCE",
-    "type_of_residence": "Apartment/condo unit",
-    "status_description": "Licensed",
-    "longitude": "-114.08356870421531",
-    "latitude": "51.04361386008698",
-    "point": {
-      "type": "Point",
-      "coordinates": [
-        -114.08356870421531,
-        51.04361386008698
-      ]
-    },
-    ":@computed_region_4b54_tmc4": "14",
-    ":@computed_region_4a3i_ccfj": "1",
-    ":@computed_region_kxmf_bzkv": "260",
-    ":@computed_region_p8tp_5dkv": "2"
   },
   {
     "business_licence_number": "BL305804",
@@ -62258,16 +62278,6 @@
     ":@computed_region_p8tp_5dkv": "1"
   },
   {
-    "business_licence_number": "BL239419",
-    "business_id": "15966914",
-    "address": "178R CRANFIELD GR SE",
-    "business_licence_type": "SHORT TERM RENTAL - PRIMARY RESIDENCE",
-    "type_of_residence": "Legally registered suite",
-    "licenced_date": "2026-12-01T13:37:21",
-    "licenced_expiry_date": "2027-12-01T13:37:21",
-    "status_description": "Licensed"
-  },
-  {
     "business_licence_number": "BL304371",
     "business_id": "16770505",
     "address": "#113 1403 26A ST SW",
@@ -85897,16 +85907,6 @@
     ":@computed_region_4a3i_ccfj": "3",
     ":@computed_region_kxmf_bzkv": "294",
     ":@computed_region_p8tp_5dkv": "8"
-  },
-  {
-    "business_licence_number": "BL304083",
-    "business_id": "16767444",
-    "address": "920B 17 AV SE",
-    "business_licence_type": "SHORT TERM RENTAL - NON-PRIMARY RESIDENCE",
-    "type_of_residence": "Apartment/condo unit",
-    "licenced_date": "2026-05-07T11:11:21",
-    "licenced_expiry_date": "2027-05-07T11:11:21",
-    "status_description": "Licensed"
   },
   {
     "business_licence_number": "BL294088",
