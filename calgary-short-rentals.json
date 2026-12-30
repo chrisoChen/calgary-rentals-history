@@ -115,6 +115,128 @@
     ":@computed_region_p8tp_5dkv": "11"
   },
   {
+    "business_licence_number": "BL291376",
+    "business_id": "16622821",
+    "address": "7908 MASTERS BV SE",
+    "business_licence_type": "SHORT TERM RENTAL - PRIMARY RESIDENCE",
+    "type_of_residence": "A bedroom in the home",
+    "licenced_date": "2026-05-08T08:35:33",
+    "licenced_expiry_date": "2027-05-08T08:35:33",
+    "status_description": "Licensed",
+    "longitude": "-113.92152994343118",
+    "latitude": "50.895581040908326",
+    "point": {
+      "type": "Point",
+      "coordinates": [
+        -113.92152994343118,
+        50.895581040908326
+      ]
+    },
+    ":@computed_region_4b54_tmc4": "4",
+    ":@computed_region_4a3i_ccfj": "3",
+    ":@computed_region_kxmf_bzkv": "116",
+    ":@computed_region_p8tp_5dkv": "8"
+  },
+  {
+    "business_licence_number": "BL297999",
+    "business_id": "16698565",
+    "address": "99B BERNARD DR NW",
+    "business_licence_type": "SHORT TERM RENTAL - PRIMARY RESIDENCE",
+    "type_of_residence": "Legally registered suite",
+    "licenced_date": "2026-11-06T11:38:30",
+    "licenced_expiry_date": "2027-11-06T11:38:30",
+    "status_description": "Licensed",
+    "longitude": "-114.078365059005",
+    "latitude": "51.134606074417384",
+    "point": {
+      "type": "Point",
+      "coordinates": [
+        -114.078365059005,
+        51.134606074417384
+      ]
+    },
+    ":@computed_region_4b54_tmc4": "2",
+    ":@computed_region_4a3i_ccfj": "2",
+    ":@computed_region_kxmf_bzkv": "273",
+    ":@computed_region_p8tp_5dkv": "4"
+  },
+  {
+    "business_licence_number": "BL300131",
+    "business_id": "16724288",
+    "address": "1147 9 ST SE",
+    "business_licence_type": "SHORT TERM RENTAL - NON-PRIMARY RESIDENCE",
+    "type_of_residence": "Apartment/condo unit",
+    "licenced_date": "2026-01-22T12:46:18",
+    "licenced_expiry_date": "2027-01-22T12:46:18",
+    "status_description": "Licensed"
+  },
+  {
+    "business_licence_number": "BL287978",
+    "business_id": "16581621",
+    "address": "82B AQUILA DR NW",
+    "business_licence_type": "SHORT TERM RENTAL - NON-PRIMARY RESIDENCE",
+    "type_of_residence": "Duplex/triplex",
+    "licenced_date": "2026-01-22T09:14:45",
+    "licenced_expiry_date": "2027-01-22T09:14:45",
+    "status_description": "Licensed",
+    "longitude": "-114.16404290540943",
+    "latitude": "51.18711081501421",
+    "point": {
+      "type": "Point",
+      "coordinates": [
+        -114.16404290540943,
+        51.18711081501421
+      ]
+    },
+    ":@computed_region_4b54_tmc4": "3",
+    ":@computed_region_4a3i_ccfj": "2",
+    ":@computed_region_kxmf_bzkv": "225",
+    ":@computed_region_p8tp_5dkv": "10"
+  },
+  {
+    "business_licence_number": "BL270921",
+    "business_id": "16360000",
+    "address": "19G PRESTWICK CV SE",
+    "business_licence_type": "SHORT TERM RENTAL - NON-PRIMARY RESIDENCE",
+    "type_of_residence": "Single/detached house",
+    "licenced_date": "2026-07-08T22:03:52",
+    "licenced_expiry_date": "2027-07-08T22:03:52",
+    "status_description": "Licensed"
+  },
+  {
+    "business_licence_number": "BL263667",
+    "business_id": "16272585",
+    "address": "#2707 1010 6 ST SW",
+    "business_licence_type": "SHORT TERM RENTAL - NON-PRIMARY RESIDENCE",
+    "type_of_residence": "Apartment/condo unit",
+    "licenced_date": "2027-01-10T15:38:54",
+    "licenced_expiry_date": "2028-01-10T15:38:54",
+    "status_description": "Licensed",
+    "longitude": "-114.07597864651221",
+    "latitude": "51.0433137760931",
+    "point": {
+      "type": "Point",
+      "coordinates": [
+        -114.07597864651221,
+        51.0433137760931
+      ]
+    },
+    ":@computed_region_4b54_tmc4": "14",
+    ":@computed_region_4a3i_ccfj": "1",
+    ":@computed_region_kxmf_bzkv": "260",
+    ":@computed_region_p8tp_5dkv": "2"
+  },
+  {
+    "business_licence_number": "BL300129",
+    "business_id": "16724262",
+    "address": "920A 17 AV SE",
+    "business_licence_type": "SHORT TERM RENTAL - NON-PRIMARY RESIDENCE",
+    "type_of_residence": "Apartment/condo unit",
+    "licenced_date": "2026-01-30T13:57:56",
+    "licenced_expiry_date": "2027-01-30T13:57:56",
+    "status_description": "Licensed"
+  },
+  {
     "business_licence_number": "BL304193",
     "business_id": "16768772",
     "address": "961B LIVINGSTON VW NE",
@@ -251,16 +373,6 @@
     ":@computed_region_4a3i_ccfj": "1",
     ":@computed_region_kxmf_bzkv": "208",
     ":@computed_region_p8tp_5dkv": "2"
-  },
-  {
-    "business_licence_number": "BL300131",
-    "business_id": "16724288",
-    "address": "1147 9 ST SE",
-    "business_licence_type": "SHORT TERM RENTAL - NON-PRIMARY RESIDENCE",
-    "type_of_residence": "Apartment/condo unit",
-    "licenced_date": "2026-01-22T12:46:18",
-    "licenced_expiry_date": "2027-01-22T12:46:18",
-    "status_description": "Licensed"
   },
   {
     "business_licence_number": "BL300524",
@@ -905,16 +1017,6 @@
     ":@computed_region_4a3i_ccfj": "3",
     ":@computed_region_kxmf_bzkv": "116",
     ":@computed_region_p8tp_5dkv": "8"
-  },
-  {
-    "business_licence_number": "BL300129",
-    "business_id": "16724262",
-    "address": "920A 17 AV SE",
-    "business_licence_type": "SHORT TERM RENTAL - NON-PRIMARY RESIDENCE",
-    "type_of_residence": "Apartment/condo unit",
-    "licenced_date": "2026-01-30T13:57:56",
-    "licenced_expiry_date": "2027-01-30T13:57:56",
-    "status_description": "Licensed"
   },
   {
     "business_licence_number": "BL270147",
@@ -1883,29 +1985,6 @@
     ":@computed_region_p8tp_5dkv": "8"
   },
   {
-    "business_licence_number": "BL291376",
-    "business_id": "16622821",
-    "address": "7908 MASTERS BV SE",
-    "business_licence_type": "SHORT TERM RENTAL - PRIMARY RESIDENCE",
-    "type_of_residence": "A bedroom in the home",
-    "licenced_date": "2026-05-08T08:35:33",
-    "licenced_expiry_date": "2027-05-08T08:35:33",
-    "status_description": "Licensed",
-    "longitude": "-113.92152994343118",
-    "latitude": "50.895581040908326",
-    "point": {
-      "type": "Point",
-      "coordinates": [
-        -113.92152994343118,
-        50.895581040908326
-      ]
-    },
-    ":@computed_region_4b54_tmc4": "4",
-    ":@computed_region_4a3i_ccfj": "3",
-    ":@computed_region_kxmf_bzkv": "116",
-    ":@computed_region_p8tp_5dkv": "8"
-  },
-  {
     "business_licence_number": "BL283822",
     "business_id": "16530271",
     "address": "415 ROXBORO RD SW",
@@ -2318,29 +2397,6 @@
     ":@computed_region_4a3i_ccfj": "3",
     ":@computed_region_kxmf_bzkv": "54",
     ":@computed_region_p8tp_5dkv": "11"
-  },
-  {
-    "business_licence_number": "BL297999",
-    "business_id": "16698565",
-    "address": "99B BERNARD DR NW",
-    "business_licence_type": "SHORT TERM RENTAL - PRIMARY RESIDENCE",
-    "type_of_residence": "Legally registered suite",
-    "licenced_date": "2026-11-06T11:38:30",
-    "licenced_expiry_date": "2027-11-06T11:38:30",
-    "status_description": "Licensed",
-    "longitude": "-114.078365059005",
-    "latitude": "51.134606074417384",
-    "point": {
-      "type": "Point",
-      "coordinates": [
-        -114.078365059005,
-        51.134606074417384
-      ]
-    },
-    ":@computed_region_4b54_tmc4": "2",
-    ":@computed_region_4a3i_ccfj": "2",
-    ":@computed_region_kxmf_bzkv": "273",
-    ":@computed_region_p8tp_5dkv": "4"
   },
   {
     "business_licence_number": "BL301319",
@@ -11520,29 +11576,6 @@
     ":@computed_region_p8tp_5dkv": "2"
   },
   {
-    "business_licence_number": "BL287978",
-    "business_id": "16581621",
-    "address": "82B AQUILA DR NW",
-    "business_licence_type": "SHORT TERM RENTAL - NON-PRIMARY RESIDENCE",
-    "type_of_residence": "Duplex/triplex",
-    "licenced_date": "2026-01-22T09:14:45",
-    "licenced_expiry_date": "2027-01-22T09:14:45",
-    "status_description": "Licensed",
-    "longitude": "-114.16404290540943",
-    "latitude": "51.18711081501421",
-    "point": {
-      "type": "Point",
-      "coordinates": [
-        -114.16404290540943,
-        51.18711081501421
-      ]
-    },
-    ":@computed_region_4b54_tmc4": "3",
-    ":@computed_region_4a3i_ccfj": "2",
-    ":@computed_region_kxmf_bzkv": "225",
-    ":@computed_region_p8tp_5dkv": "10"
-  },
-  {
     "business_licence_number": "BL269349",
     "business_id": "16338006",
     "address": "#3109 1188 3 ST SE",
@@ -18096,16 +18129,6 @@
     ":@computed_region_p8tp_5dkv": "10"
   },
   {
-    "business_licence_number": "BL270921",
-    "business_id": "16360000",
-    "address": "19G PRESTWICK CV SE",
-    "business_licence_type": "SHORT TERM RENTAL - NON-PRIMARY RESIDENCE",
-    "type_of_residence": "Single/detached house",
-    "licenced_date": "2026-07-08T22:03:52",
-    "licenced_expiry_date": "2027-07-08T22:03:52",
-    "status_description": "Licensed"
-  },
-  {
     "business_licence_number": "BL284774",
     "business_id": "16542193",
     "address": "5416 14 AV SE",
@@ -18472,29 +18495,6 @@
     ":@computed_region_4a3i_ccfj": "2",
     ":@computed_region_kxmf_bzkv": "24",
     ":@computed_region_p8tp_5dkv": "7"
-  },
-  {
-    "business_licence_number": "BL263667",
-    "business_id": "16272585",
-    "address": "#2707 1010 6 ST SW",
-    "business_licence_type": "SHORT TERM RENTAL - NON-PRIMARY RESIDENCE",
-    "type_of_residence": "Apartment/condo unit",
-    "licenced_date": "2027-01-10T15:38:54",
-    "licenced_expiry_date": "2028-01-10T15:38:54",
-    "status_description": "Licensed",
-    "longitude": "-114.07597864651221",
-    "latitude": "51.0433137760931",
-    "point": {
-      "type": "Point",
-      "coordinates": [
-        -114.07597864651221,
-        51.0433137760931
-      ]
-    },
-    ":@computed_region_4b54_tmc4": "14",
-    ":@computed_region_4a3i_ccfj": "1",
-    ":@computed_region_kxmf_bzkv": "260",
-    ":@computed_region_p8tp_5dkv": "2"
   },
   {
     "business_licence_number": "BL282331",
